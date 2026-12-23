@@ -1,15 +1,2 @@
-# RELEASE NOTES
-
-## Version
-HOT-6 Digital Boutique
-
-## Major Features
-- Catalogue filters
-- Product cards
-- Enquiry selection
-- Product detail preview
-- Size guide
-- Collection pages structure
-
-## Next Planned Version
-HOT-7 Launch Candidate
+# HOT-7 review release
+Eight independent pages and photography-led editorial identity. Existing enquiry features remain available. Not approved for production deployment yet. Confirm contacts and portfolio permissions before public launch.
