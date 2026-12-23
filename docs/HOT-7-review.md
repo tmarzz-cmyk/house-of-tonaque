@@ -11,3 +11,6 @@ Baseline main: bef7c4ed6687491269bf203d6f7b307259dae09c.
 
 ## HOT-7.1 glass refinement
 Owner requested visibly transparent glass after reviewing the operational mobile preview. The continuous full-height hero photograph, lower tint and blur, luminous copper edges and text-shadow contrast treatment address this targeted refinement. All page content and functionality remain unchanged. Visual acceptance is pending owner review.
+
+## HOT-7.2 mobile founder framing
+The owner confirmed the glass treatment and requested that the homepage heading not obscure Aqueline’s mouth. A mobile-home-only panel offset retains the existing portrait scale and blends its lower edge into the same full-height background; typography, other pages and glass styling are unchanged.
