@@ -1,6 +1,5 @@
-# TODO
-
-- Replace placeholder product content with real products
-- Add real garment photos
-- Build HOT-7 Launch Candidate
-- Confirm WhatsApp prefilled enquiry text in future version
+# Before release
+- Founders review editorial design and photos.
+- Confirm House of Tonaque business WhatsApp number and email.
+- Add completed garment images only with required permission, separately from inspiration imagery.
+- Approve merge and deployment.
