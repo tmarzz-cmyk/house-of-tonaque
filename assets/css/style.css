@@ -183,15 +183,65 @@ small,.caption{font-size:.8rem;color:var(--muted)}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}.intro{display:none!important}.js .reveal{opacity:1!important;transform:none!important}}
 @supports not (backdrop-filter:blur(1px)){.glass,.site-header,.filter-bar{background:#29351fef}}
 
-/* Keep the editorial image visible and both founders in frame on mobile. */
+/* HOT-7.1 — clear, luminous editorial glass.
+   The same full-height photograph continues beneath the hero copy on mobile. */
 body{isolation:isolate}
-@media(max-width:720px){
- .hero{min-height:0;padding-top:clamp(210px,58vw,390px);padding-bottom:47px}
- .hero .hero-media{height:clamp(270px,73vw,490px);object-fit:cover;object-position:var(--mobile-focus,center);mask-image:linear-gradient(#000 0%,#000 75%,transparent 100%)}
- .hero::before{background:linear-gradient(0deg,#15200ec4,transparent 65%)}
- .hero-panel,.hero--bottom .hero-panel,.hero--atelier .hero-panel{background:linear-gradient(125deg,rgba(94,105,66,.29),rgba(18,25,12,.54));backdrop-filter:blur(8px) saturate(125%)}
+body::before{
+ background:linear-gradient(140deg,rgba(18,25,12,.40),rgba(19,28,14,.48)),var(--page-bg) center/cover no-repeat;
+}
+.glass,.filter-bar{
+ background:linear-gradient(125deg,rgba(226,204,162,.13),rgba(64,82,43,.09) 47%,rgba(17,26,12,.28)),rgba(25,35,17,.12);
+ border-color:rgba(230,189,142,.43);
+ box-shadow:0 18px 65px rgba(6,12,4,.25),inset 0 1px 0 rgba(255,248,229,.46),inset 0 -1px 0 rgba(219,170,123,.12),0 0 26px rgba(219,170,123,.07);
+ -webkit-backdrop-filter:blur(5px) saturate(137%);backdrop-filter:blur(5px) saturate(137%);
+}
+.site-header{
+ background:linear-gradient(118deg,rgba(85,99,55,.27),rgba(19,28,13,.37));
+ border-bottom-color:rgba(230,189,142,.39);
+ box-shadow:0 4px 24px rgba(6,12,4,.15),inset 0 1px 0 rgba(255,242,212,.12);
+ -webkit-backdrop-filter:blur(8px) saturate(135%);backdrop-filter:blur(8px) saturate(135%);
+}
+.hero::before{
+ background:linear-gradient(90deg,rgba(14,21,9,.30),rgba(18,26,12,.10) 52%,transparent 82%),
+ linear-gradient(0deg,rgba(15,24,10,.32),transparent 45%);
+}
+.hero .hero-panel{
+ background:linear-gradient(135deg,rgba(208,213,158,.15),rgba(35,48,21,.14) 45%,rgba(15,24,10,.29));
+ border-color:rgba(236,196,151,.58);
+ box-shadow:0 19px 60px rgba(6,12,4,.24),inset 0 1px 0 rgba(255,249,232,.58),inset 1px 0 0 rgba(249,229,193,.16),0 0 27px rgba(219,170,123,.11);
+ -webkit-backdrop-filter:blur(4px) saturate(134%);backdrop-filter:blur(4px) saturate(134%);
+}
+.hero-panel h1,.hero-panel p,.glass h2,.glass h3,.glass p,.glass label{ text-shadow:0 1px 4px rgba(7,12,3,.72),0 2px 15px rgba(7,12,3,.34) }
+.hero-panel .btn.ghost{background:rgba(18,28,12,.18);border-color:rgba(236,196,151,.64);-webkit-backdrop-filter:blur(2px);backdrop-filter:blur(2px)}
+.hero-note,.photo-label{background:rgba(20,30,13,.36);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px);border-color:rgba(236,196,151,.32)}
+.quote-card,.contact-info{background-color:rgba(17,25,11,.12)}
+.footer{background:rgba(17,25,12,.40);-webkit-backdrop-filter:blur(5px);backdrop-filter:blur(5px)}
+@media(max-width:1040px){
+ .nav{background:rgba(20,30,14,.60);-webkit-backdrop-filter:blur(10px) saturate(130%);backdrop-filter:blur(10px) saturate(130%)}
 }
 @media(max-width:720px){
- .hero{padding-top:clamp(165px,51vw,365px)}
- .hero .hero-media{height:clamp(180px,56.25vw,405px);object-fit:contain;object-position:top center;mask-image:linear-gradient(#000 0%,#000 82%,transparent 100%)}
+ .hero{
+  min-height:0;padding-top:clamp(285px,80vw,460px);padding-bottom:48px;overflow:hidden;
+ }
+ .hero .hero-media{
+  inset:0;width:100%;height:100%;object-fit:cover;object-position:68% center;mask-image:none;
+ }
+ .hero--home .hero-media{object-position:85% center}
+ .hero--house .hero-media{object-position:52% center}
+ .hero--atelier .hero-media{object-position:76% center}
+ .hero--gallery .hero-media{object-position:50% center}
+ .hero--collections .hero-media,.hero--uniforms .hero-media{object-position:77% center}
+ .hero--contact .hero-media{object-position:70% center}
+ .hero--journal .hero-media{object-position:72% center}
+ .hero::before{
+  background:linear-gradient(180deg,rgba(12,19,7,.03),transparent 24%,rgba(13,23,9,.17) 44%,rgba(13,23,9,.25) 70%,rgba(13,23,9,.37));
+ }
+ .hero .hero-panel{
+  background:linear-gradient(135deg,rgba(130,149,83,.15),rgba(28,39,17,.18) 50%,rgba(12,22,8,.28));
+  -webkit-backdrop-filter:blur(3.5px) saturate(135%);backdrop-filter:blur(3.5px) saturate(135%);
+ }
+ .hero-note,.hero--bottom .hero-note{background:rgba(14,23,9,.32)}
+}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
+ .glass,.site-header,.filter-bar,.hero .hero-panel,.nav{background:rgba(25,35,16,.72)}
 }
